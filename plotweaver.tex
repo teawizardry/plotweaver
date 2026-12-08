@@ -874,7 +874,7 @@ This is a series of custom boxes that will stay the same height regardless of co
     doc new         = 2026-08-26,
     doc parameter   = \marg{key-value pairs},
   ]{}{}
-  This command is provided by \disptxt{plotweaver-statblock.sty} and can be used by passing \dispvar{statblock} into the document class options. generates a statblock which is populated by a series of key-value pairs. The statblock is a custom \disptxt{tcolorbox}, and it will change to match the current color scheme. Spe Pcial thanks to \texttt{cosmicducks} for contributing this command!
+  This command is provided by \disptxt{plotweaver-statblock.sty} and can be used by passing \dispvar{statblock} into the document class options. generates a statblock which is populated by a series of key-value pairs. The statblock is a custom \disptxt{tcolorbox}, and it will change to match the current color scheme. Special thanks to \texttt{cosmicducks} for contributing this command!
 \end{docCommand}
 
 \begin{docKeys}[
@@ -1333,6 +1333,17 @@ Generates a page character sheet. Each value is set by a key-value pair that is 
 
 The keys used for making a character sheet. These are all initialized as empty, other than the boolean switches. Other attributes, like physical defense, are derived from the provided key-value pairs.
 \end{docKeys}
+
+\section{Miscellaneous}
+
+\begin{docCommand}[
+    doc name        = whl,
+    doc description = { \whl{white highlight} },
+    doc parameter   = \marg{text},
+    doc new     = 2026-12-08,
+  ]{}{}
+  This command \whl{highlights text.} Special thanks to Tim Sims for contributing this command!
+\end{docCommand}
 
 \section{Color Schemes}
 \tcbdocmarginnote{\tcbdocnew{2026-08-12}}

@@ -366,3 +366,16 @@
 \renewcommand{\cftsubsecpagefont}{\color{cstextcolor}\sffamily}
 \renewcommand{\cftsecleader}{\color{cscolor}\bfseries\cftdotfill{\cftdotsep}}
 \renewcommand{\cftdotsep}{3}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%               HIGHLIGHTING                %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\ifmistborn
+    \NewDocumentCommand{\whl}{m}{
+        \colorbox{csdim}{\textcolor{white}{#1}}
+    }
+\else
+    \NewDocumentCommand{\whl}{m}{
+        \colorbox{cscolor}{\textcolor{white}{#1}}
+    }
+\fi
